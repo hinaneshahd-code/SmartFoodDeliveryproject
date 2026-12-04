@@ -7,7 +7,7 @@ import com.fooddelivery.domain.Order;
  * the order, where it is picked up and how far it must travel.
  * Locations are simple (x, y) coordinates in kilometres.
  */
-public class DeliveryRequest {
+public final class DeliveryRequest {
     private final Order order;
     private final double pickupX;
     private final double pickupY;
