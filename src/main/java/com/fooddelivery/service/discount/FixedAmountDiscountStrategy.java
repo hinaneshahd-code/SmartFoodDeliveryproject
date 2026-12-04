@@ -1,7 +1,7 @@
 package com.fooddelivery.service.discount;
 
 public class FixedAmountDiscountStrategy implements DiscountStrategy {
-    private double discountAmount;
+    private final double discountAmount;
 
     public FixedAmountDiscountStrategy(double discountAmount) {
         this.discountAmount = discountAmount;

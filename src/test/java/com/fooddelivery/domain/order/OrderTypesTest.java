@@ -39,7 +39,7 @@ class OrderTypesTest {
 
     @Test
     void scheduledOrderDefaultsToScheduledType() {
-        TypedOrder o = new ScheduledOrder("C1", LocalDateTime.now().plusHours(3));
+    	TypedOrder o = new ScheduledOrder("C1", LocalDateTime.of(2030, 1, 1, 12, 0));
         assertEquals("SCHEDULED", o.getOrderType());
         assertEquals(0.0, o.getExtraDeliveryFee(), 0.001);
     }
