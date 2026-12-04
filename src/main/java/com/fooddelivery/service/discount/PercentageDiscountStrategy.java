@@ -1,7 +1,7 @@
 package com.fooddelivery.service.discount;
 
 public class PercentageDiscountStrategy implements DiscountStrategy {
-    private double percentage; // مثال: 0.15 تعني 15%
+    private final double percentage; // مثال: 0.15 تعني 15%
 
     public PercentageDiscountStrategy(double percentage) {
         this.percentage = percentage;

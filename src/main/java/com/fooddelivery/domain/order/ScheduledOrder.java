@@ -1,6 +1,7 @@
 package com.fooddelivery.domain.order;
 
 import java.time.LocalDateTime;
+import java.time.ZoneId;
 
 /**
  * Scheduled order: must be delivered at a time in the future (US5.2).
@@ -31,7 +32,7 @@ public class ScheduledOrder extends TypedOrder {
      * @throws IllegalArgumentException if the time is in the past
      */
     public void setScheduledTime(LocalDateTime scheduledTime) {
-        if (scheduledTime != null && scheduledTime.isBefore(LocalDateTime.now())) {
+    	if (scheduledTime != null && scheduledTime.isBefore(LocalDateTime.now(ZoneId.systemDefault()))) {
             throw new IllegalArgumentException("Scheduled time cannot be in the past");
         }
         this.scheduledTime = scheduledTime;
