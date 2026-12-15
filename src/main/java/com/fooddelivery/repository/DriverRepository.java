@@ -12,6 +12,7 @@ public interface DriverRepository {
      */
     void save(Driver driver);
 
+
     /**
      * Finds a driver by id.
      *
